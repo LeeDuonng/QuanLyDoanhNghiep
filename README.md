@@ -14,7 +14,6 @@
 - Phân quyền
 - ...
 
-Liên hệ Zalo: 0971533147 - 200k
 
 ![image](https://github.com/LeeDuonng/QuanLyDoanhNghiep/assets/89838052/f51f5db5-eca2-4526-bd2c-a58d0b19e564)
 ![image](https://github.com/LeeDuonng/QuanLyDoanhNghiep/assets/89838052/f3540bf2-16ba-4289-b8a5-f966ef3b3779)
